@@ -1,6 +1,8 @@
 # Schedurly
 
-Skills that teach your AI agent to write, schedule and measure social media posts. Install all of them:
+The social media scheduler built for AI agents. Your agent writes a native post for each network, schedules it with your approval and tracks how it performs.
+
+These skills teach your agent how to do it well. Install all of them:
 
 ```
 npx skills add schedurly/skills
