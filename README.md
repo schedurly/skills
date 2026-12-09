@@ -20,7 +20,7 @@ They work in Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and the othe
 | --- | --- |
 | [`social-writing`](skills/social-writing/SKILL.md) | How to write for each network, and how to turn one article or video into a week of native posts. Works without Schedurly |
 | [`schedurly`](skills/schedurly/SKILL.md) | Connecting to Schedurly, its tools, and the rules for posting safely on someone's behalf |
-| [`schedurly-posting`](skills/schedurly-posting/SKILL.md) | Saving drafts and scheduling posts with the right settings for each of the 20 networks |
+| [`schedurly-posting`](skills/schedurly-posting/SKILL.md) | Saving drafts and scheduling posts with the right settings for each network |
 | [`schedurly-media`](skills/schedurly-media/SKILL.md) | Reusing and uploading images and video, and matching files to networks |
 | [`schedurly-campaigns`](skills/schedurly-campaigns/SKILL.md) | Content calendars, launch sequences and repurposing long content |
 | [`schedurly-analytics`](skills/schedurly-analytics/SKILL.md) | Reading channel performance and writing honest reports |
