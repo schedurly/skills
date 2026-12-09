@@ -1,4 +1,4 @@
-# Schedurly skills
+# Schedurly
 
 Skills that teach your AI agent to write, schedule and measure social media posts. Install all of them:
 
